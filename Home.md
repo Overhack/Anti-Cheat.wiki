@@ -168,7 +168,7 @@ hash|JSON|JSON list of all `MD5 Hash` *(Example `eceb848b83827768be190d1f2a13711
    <input name="password" type="password" placeholder="Password" required>
    <input name="type" type="text" placeholder="system/ingame" required>
    <input name="pid" type="text" placeholder="JSON List of pid/mid" required>
-   <input name="filename" type="text" placeholder="JSON List of MD5 Hash" required>
+   <input name="filename" type="text" placeholder="JSON List of fullpath+filename" required>
    <input name="hash" type="text" placeholder="JSON List of MD5 Hash" required>
    <input name="task" type="text" value="update:process" class="hide hidden" readonly required>
    <button type="submit">Update Session</button> 
