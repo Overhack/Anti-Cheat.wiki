@@ -184,3 +184,17 @@ CODE|DESCRIPTION
 205|Internal Error
 404|Missing parameters
 1403|Invalid API key
+
+## Game IDs
+
+ID|NAME
+---|---
+1|<a href="https://www.overhack.cloud/games/1">Warface</a>
+2|<a href="https://www.overhack.cloud/games/2">Zula Europe</a>
+3|<a href="https://www.overhack.cloud/games/3">S.K.I.L.L. Special Force 2</a>
+4|<a href="https://www.overhack.cloud/games/4">Counter-Strike: Global Offensive</a>
+5|<a href="https://www.overhack.cloud/games/5">League of Legends</a>
+6|<a href="https://www.overhack.cloud/games/6">Dota 2</a>
+7|<a href="https://www.overhack.cloud/games/7">Dead by Daylight</a>
+8|<a href="https://www.overhack.cloud/games/8">Fortnite</a>
+9|<a href="https://www.overhack.cloud/games/9">Black Squad</a>
