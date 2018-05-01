@@ -1,0 +1,11 @@
+## Index
+
+1. <a href="#introduction">Introduction</a>
+2. <a href="#functions">Functions</a>
+   - <a href="#login">Login</a>
+   - <a href="#logout">Logout</a>
+   - <a href="#create-session">Create Session</a>
+   - <a href="#add-screenshots-to-a-session">Add screenshots to a Session</a>
+   - <a href="#add-processes-to-a-session">Add processes to a Session</a>
+3. <a href="#game-ids">Game IDs</a>
+4. <a href="#faq">F.A.Q.</a>
