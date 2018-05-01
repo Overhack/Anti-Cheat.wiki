@@ -1,4 +1,4 @@
-# OVERHACK ANTI-CHEAT API WIKI
+# **OVERHACK ANTI-CHEAT API WIKI**
 Welcome to the official GitHub repository for the **Overhack Anti-Cheat API**. **Overhack Project** is a free competitive platform, with a dedicated Anti-Cheat, for the first time as a server-side application.
 If you want to know more about **Overhack Project** please [click here](https://www.overhack.cloud).
 
@@ -72,7 +72,7 @@ CODE|DESCRIPTION
 106|Already logged out
 
 ### Create Session
-Use `session.php`
+Use `/session.php`
 
 PARAM|TYPE|DESCRIPTION|REQUIRED
 ---|---|---|---
@@ -107,11 +107,12 @@ CODE|DESCRIPTION
 204|Account banned or wrong Username/Email or Password
 205|Internal Error
 210|Invalid Game ID or Game currently suspended
+403|Invalid Username/Email or Password
 404|Missing parameters
 1403|Invalid API key
 
 ### Add Screenshots to a Session
-Use `session.php`
+Use `/session.php`
 
 PARAM|TYPE|DESCRIPTION|REQUIRED
 ---|---|---|---
@@ -142,11 +143,12 @@ CODE|DESCRIPTION
 201|Session updated
 204|Session not found
 205|Internal Error
+403|Invalid Username/Email or Password
 404|Missing parameters
 1403|Invalid API key
 
 ### Add System/In-game Processes to a Session
-Use `session.php`
+Use `/session.php`
 
 PARAM|TYPE|DESCRIPTION|REQUIRED
 ---|---|---|---
@@ -182,6 +184,77 @@ CODE|DESCRIPTION
 201|Session updated
 204|Session not found
 205|Internal Error
+403|Invalid Username/Email or Password
+404|Missing parameters
+1403|Invalid API key
+
+### Add Warning
+Use `/session.php`
+
+PARAM|TYPE|DESCRIPTION|REQUIRED
+---|---|---|---
+task|string|The `task` value is the **action** you are going to perform|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+callback|string|Your Overhack API Key|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+username|string|Overhack account Username or Email|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+password|string|Overhack account Password|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+type|string|`file` - `macro` - `process` - `screen`|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+extrainfo|string|Description of your detection|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+
+
+**Example of usage (HTML)**
+```HTML
+<form method="POST" action="https://www.overhack.cloud/api/2.0/session.php">
+   <input name="callback" type="text" placeholder="API Key" required>
+   <input name="username" type="text" placeholder="Username/Email" required>
+   <input name="password" type="password" placeholder="Password" required>
+   <input name="type" type="text" placeholder="system/ingame" required>
+   <input name="extrainfo" type="text" placeholder="Detection description" required>
+   <input name="task" type="text" value="update:warning" class="hide hidden" readonly required>
+   <button type="submit">Update Session</button> 
+</form>
+```
+
+**Return code**
+
+CODE|DESCRIPTION
+---|---
+201|Session updated
+204|Session not found
+205|Internal Error
+403|Invalid Username/Email or Password
+404|Missing parameters
+1403|Invalid API key
+
+### Close Session
+Use `/session.php`
+
+PARAM|TYPE|DESCRIPTION|REQUIRED
+---|---|---|---
+task|string|The `task` value is the **action** you are going to perform|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+callback|string|Your Overhack API Key|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+username|string|Overhack account Username or Email|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+password|string|Overhack account Password|<div align="center"><img src="https://image.flaticon.com/icons/svg/390/390973.svg" width="16" height="16" /></div>
+
+
+**Example of usage (HTML)**
+```HTML
+<form method="POST" action="https://www.overhack.cloud/api/2.0/session.php">
+   <input name="callback" type="text" placeholder="API Key" required>
+   <input name="username" type="text" placeholder="Username/Email" required>
+   <input name="password" type="password" placeholder="Password" required>
+   <input name="task" type="text" value="close" class="hide hidden" readonly required>
+   <button type="submit">Update Session</button> 
+</form>
+```
+
+**Return code**
+
+CODE|DESCRIPTION
+---|---
+201|Session updated
+204|Session not found
+205|Internal Error
+403|Invalid Username/Email or Password
 404|Missing parameters
 1403|Invalid API key
 
@@ -198,3 +271,5 @@ ID|NAME
 7|<a href="https://www.overhack.cloud/games/7">Dead by Daylight</a>
 8|<a href="https://www.overhack.cloud/games/8">Fortnite</a>
 9|<a href="https://www.overhack.cloud/games/9">Black Squad</a>
+
+## F.A.Q.
